@@ -20,7 +20,7 @@ st.header("🛒 Blino Supermart")
 # 2. Input Section
 with st.form("inventory_form", clear_on_submit=True):
     col_a, col_b = st.columns([2, 1])
-    food_name = col_a.text_input('Item Name', placeholder="e.g. rice").lower()
+    food_name = col_a.selectbox('Texts', options=['rice','beans', 'tomatoes', "chicken", "turkey", "fish"])
     quantity = col_b.number_input("Quantity", min_value=1, step=1)
     submitted = st.form_submit_button("Add to Cart")
 
