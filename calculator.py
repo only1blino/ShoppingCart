@@ -1,5 +1,4 @@
 import streamlit as st
-import pandas as pd
 
 st.set_page_config(page_title="Blino Calculator", page_icon="🧮",layout="wide", initial_sidebar_state= "auto", menu_items={
     "Get Help": "https://yoursite.com/help",
